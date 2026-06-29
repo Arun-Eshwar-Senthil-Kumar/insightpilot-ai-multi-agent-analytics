@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.DS_Store
+
+models/*.pkl
+outputs/*.csv
+outputs/*.md

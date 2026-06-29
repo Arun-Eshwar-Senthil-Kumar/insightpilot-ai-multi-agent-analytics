@@ -1,0 +1,30 @@
+Revenue is calculated as quantity multiplied by unit price for each order.
+Cancelled orders should be excluded from revenue calculations if an order_status column exists.
+Top categories are determined by ranking total revenue from highest to lowest across all categories.
+Monthly revenue is calculated by grouping all orders by their calendar month and summing the revenue column.
+High-value products are products whose total cumulative revenue places them in the top 20 percent of all products.
+Average order value is calculated by dividing total revenue by the total number of individual orders.
+Prediction accuracy improves significantly when at least 18 months of historical monthly revenue data is available.
+Business recommendations should weigh revenue performance, order volume, growth trend, and product mix together.
+Country-level analysis compares total revenue generated from customers in each geographic region.
+Category performance is best evaluated using both total revenue and total quantity sold as combined indicators.
+Seasonal trends typically show higher sales in November and December due to holiday shopping patterns.
+Revenue by country analysis helps identify the highest-performing and lowest-performing geographic markets.
+Top products should be ranked by total revenue rather than by quantity to reflect true business value.
+A revenue growth rate above 10 percent month over month is considered a strong positive signal.
+A revenue decline of more than 15 percent month over month may indicate a market or product issue requiring investigation.
+Low-performing categories with less than 5 percent of total revenue should be reviewed for potential discontinuation.
+Electronics and Clothing typically drive the highest revenue due to higher unit prices and consistent demand.
+Food and Beauty categories tend to generate high order volumes but lower revenue per order on average.
+Sports and Home categories show strong seasonal peaks during summer months and major holiday periods.
+Market diversification across multiple countries reduces business risk from regional economic downturns.
+India and USA typically represent the highest order volumes in emerging and mature market segments respectively.
+A stable revenue trend within plus or minus 5 percent of the previous month is considered low volatility.
+The prediction model uses linear regression on monthly revenue data and is a baseline demonstration model.
+Advanced prediction models such as ARIMA or LSTM would provide more accurate forecasting for production use.
+Data quality issues such as missing dates, null revenue, or duplicate order IDs should be resolved before analysis.
+Revenue per unit price analysis can reveal whether discounting is affecting overall profitability.
+High quantity orders with low unit price may indicate bulk or wholesale transactions that skew average metrics.
+The top 3 products typically account for 30 to 50 percent of total revenue in most product catalogues.
+Country-wise revenue should be normalised by market size for fair comparative analysis in global reporting.
+Consistent month-over-month revenue growth of 5 to 10 percent is a healthy benchmark for scaling businesses.
